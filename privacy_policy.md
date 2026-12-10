@@ -26,4 +26,4 @@ Esta Política de Privacidade aplica-se ao aplicativo **Baozi Painel de Senhas d
 
 ## 7. Contato
 Em caso de dúvidas ou solicitações, entre em contato com **[Nome do Desenvolvedor ou Razão Social na Google Play]**:  
-📧 suportebaozisoftwares@gmail.com
+📧 tecnologystudiogames@gmail.com
