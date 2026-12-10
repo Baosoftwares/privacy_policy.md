@@ -1,6 +1,6 @@
 # Política de Privacidade – Baozi Painel de Senhas de Atendimento
 
-Esta Política de Privacidade aplica-se ao aplicativo **Baozi Painel de Senhas de Atendimento**, disponibilizado na Google Play Store por **[Nome do Desenvolvedor ou Razão Social na Google Play]**, e descreve como o aplicativo coleta, usa e protege as informações dos usuários.
+Esta Política de Privacidade aplica-se ao aplicativo **Baozi Painel de Senhas de Atendimento**, disponibilizado na Google Play Store por **[Baozi ou Baozi softwares Ltda na Google Play]**, e descreve como o aplicativo coleta, usa e protege as informações dos usuários.
 
 ## 1. Coleta de Informações
 - O aplicativo pode coletar dados básicos fornecidos pelo usuário, como nome e e-mail, caso sejam necessários para autenticação, configuração ou utilização de determinados recursos.
