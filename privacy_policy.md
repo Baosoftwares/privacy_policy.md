@@ -1,14 +1,14 @@
-# Política de Privacidade – Baoh Food Cardápio Digital
+# Política de Privacidade – Baozi Painel de Senhas de Atendimento
 
-Esta Política de Privacidade descreve como o aplicativo **Baoh Food Cardápio Digital** coleta, usa e protege as informações dos usuários.
+Esta Política de Privacidade aplica-se ao aplicativo **Baozi Painel de Senhas de Atendimento**, disponibilizado na Google Play Store por **[Nome do Desenvolvedor ou Razão Social na Google Play]**, e descreve como o aplicativo coleta, usa e protege as informações dos usuários.
 
 ## 1. Coleta de Informações
-- O aplicativo pode coletar dados básicos fornecidos pelo usuário, como nome e e-mail, caso sejam necessários para utilização de determinados recursos.
-- Informações de pedidos e preferências de cardápio podem ser armazenadas para melhorar a experiência do usuário.
+- O aplicativo pode coletar dados básicos fornecidos pelo usuário, como nome e e-mail, caso sejam necessários para autenticação, configuração ou utilização de determinados recursos.
+- Informações operacionais, como senhas de atendimento, filas e preferências do painel, podem ser armazenadas para o funcionamento do sistema e melhoria da experiência do usuário.
 - Não coletamos informações sensíveis sem o seu consentimento.
 
 ## 2. Uso das Informações
-- Os dados coletados são utilizados apenas para funcionamento do aplicativo, como exibir cardápios, registrar pedidos e personalizar a experiência.
+- Os dados coletados são utilizados apenas para o funcionamento do aplicativo, como gerenciar e exibir senhas de atendimento, sincronizar o painel e personalizar a experiência.
 - Não compartilhamos informações pessoais com terceiros sem autorização.
 
 ## 3. Segurança
@@ -25,5 +25,5 @@ Esta Política de Privacidade descreve como o aplicativo **Baoh Food Cardápio D
 - Esta Política de Privacidade pode ser atualizada a qualquer momento. Recomendamos revisar periodicamente.
 
 ## 7. Contato
-Em caso de dúvidas, entre em contato:  
-📧 tecnologystudiogames@gmail.com
+Em caso de dúvidas ou solicitações, entre em contato com **[Nome do Desenvolvedor ou Razão Social na Google Play]**:  
+📧 suportebaozisoftwares@gmail.com
